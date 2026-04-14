@@ -1,8 +1,8 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "env": [
-    "MONGO_URI",
-    "CALLMEBOT_API_KEY"
-  ]
+  "env": {
+    "MONGO_URI": "mongodb+srv://Vedanta:VedantaVTA@vedanta.hktiw5g.mongodb.net/?appName=Vedanta"
+    
+  }
 }
